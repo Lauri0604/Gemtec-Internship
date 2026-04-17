@@ -1,0 +1,90 @@
+
+# IDE und Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-project
+*.sublime-workspace
+*.iml
+
+# OS-spezifisch
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# Maven/Backend
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/*.log
+
+# Node.js/Frontend
+frontend/*/node_modules/
+frontend/*/dist/
+frontend/*/.env.local
+frontend/*/.env.*.local
+frontend/*/npm-debug.log
+frontend/*/yarn-debug.log
+frontend/*/yarn-error.log
+
+# Environment-Dateien
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Database
+db-data/
+!db-data/docker-compose.yml
+
+# Logs
+*.log
+logs/
+
+# Temporäre Dateien
+*.tmp
+*.temp
+*.bak
+*~
+
+# Betriebssystem
+.vscode/settings.json
+.vscode/extensions.json
+launch.json
+
+# Java
+*.class
+*.jar
+*.war
+*.nar
+*.zip
+*.tar.gz
+
+# Gradle/Maven Wrapper
+.gradle/
+gradle-app.setting
+gradlew
+gradlew.bat
+
+# IntelliJ Projekt-spezifisch
+*.ipr
+
+# Terraform/Infrastructure (falls vorhanden)
+*.tfstate*
+.terraform/
+
+# Misc
+.cache/
+.DS_Store
+.AppleDouble
+.LSOverride
